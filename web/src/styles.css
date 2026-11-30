@@ -341,3 +341,15 @@ main .landing-install, main .landing-self { padding-top: 28px; padding-bottom: 2
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+a.footer-author {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a.footer-author:hover {
+  color: inherit;
+  text-decoration-thickness: 2px;
+}
