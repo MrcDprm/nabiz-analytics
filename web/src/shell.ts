@@ -139,6 +139,12 @@ export function footer(): HTMLElement {
   return h(
     "footer",
     { class: "wrap foot" },
+    h(
+      "span",
+      null,
+      `© ${new Date().getFullYear()} `,
+      h("a", { class: "footer-author", href: "https://www.miracdeprem.com", target: "_blank", rel: "noopener" }, "Miraç Deprem"),
+    ),
     h("span", null, t("footerPrivacy")),
     h("a", { href: pub("/how-it-works") }, t("howItWorks")),
     h("a", { href: pub("/privacy") }, t("privacy")),
